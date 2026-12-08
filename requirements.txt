@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic-settings
+langchain-core
+langchain-groq
+pydantic
+pypdf
+pypdfium2
+python-docx
+pytesseract
+pillow
